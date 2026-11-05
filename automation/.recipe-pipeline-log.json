@@ -250,7 +250,9 @@
     "x-coredata://48004E7B-5E63-4DB6-AE4A-175362BBAE62/ICNote/p3222": "Beef Cheek au Poivre",
     "x-coredata://48004E7B-5E63-4DB6-AE4A-175362BBAE62/ICNote/p3223": "Roast Chicken with Braised Silverbeet, Butterbeans and Olives",
     "x-coredata://48004E7B-5E63-4DB6-AE4A-175362BBAE62/ICNote/p3224": "French Onion Soup",
-    "x-coredata://48004E7B-5E63-4DB6-AE4A-175362BBAE62/ICNote/p3238": "Herb Rice - WARNING banner (source page returned 403)"
+    "x-coredata://48004E7B-5E63-4DB6-AE4A-175362BBAE62/ICNote/p3238": "Herb Rice - WARNING banner (source page returned 403)",
+    "x-coredata://48004E7B-5E63-4DB6-AE4A-175362BBAE62/ICNote/p3250": "Taiwanese Popcorn Chicken",
+    "x-coredata://48004E7B-5E63-4DB6-AE4A-175362BBAE62/ICNote/p3241": "Kombu Celery - not a recipe (no ingredients or method, skipped silently)"
   },
   "syncedNotes": {
     "x-coredata://48004E7B-5E63-4DB6-AE4A-175362BBAE62/ICNote/p2913": true,
@@ -271,7 +273,10 @@
     "x-coredata://48004E7B-5E63-4DB6-AE4A-175362BBAE62/ICNote/p3211": true,
     "x-coredata://48004E7B-5E63-4DB6-AE4A-175362BBAE62/ICNote/p3215": true,
     "x-coredata://48004E7B-5E63-4DB6-AE4A-175362BBAE62/ICNote/p3227": true,
-    "x-coredata://48004E7B-5E63-4DB6-AE4A-175362BBAE62/ICNote/p3226": true
+    "x-coredata://48004E7B-5E63-4DB6-AE4A-175362BBAE62/ICNote/p3226": true,
+    "x-coredata://48004E7B-5E63-4DB6-AE4A-175362BBAE62/ICNote/p3284": true,
+    "x-coredata://48004E7B-5E63-4DB6-AE4A-175362BBAE62/ICNote/p3250": true,
+    "x-coredata://48004E7B-5E63-4DB6-AE4A-175362BBAE62/ICNote/p3241": true
   },
   "processedLinks": {
     "https://aussieavosfoodservice.com.au/recipes/scallop-tartare-with-smoked-australian-avocado": "Scallop Tartare with Smoked Australian Avocado",

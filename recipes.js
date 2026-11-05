@@ -7317,5 +7317,35 @@ steps:[
   'Store airtight for up to 1 week. Re-crisp soft crackers at 150 degrees C for 5 minutes and cool before packing.',
 ]},
 
+{id:390,name:'Taiwanese Popcorn Chicken',category:'Meat & Poultry',difficulty:'easy',serves:2,time:'20 min + 30 min marinating',caloriesPerServe:531,mainIngredient:'Chicken',
+ingredients:[
+  {name:'Chicken thighs, skinless and boneless',prep:'cut into 2.5cm pieces',amount:450,unit:'g'},
+  {name:'White pepper',amount:0.5,unit:'tsp'},
+  {name:'Chinese five spice powder',amount:1,unit:'tsp'},
+  {name:'Garlic',prep:'minced',amount:1.5,unit:'tbsp'},
+  {name:'Ginger',prep:'minced',amount:1,unit:'tbsp'},
+  {name:'Shaoxing wine',amount:1,unit:'tbsp'},
+  {name:'Soy sauce',amount:2,unit:'tbsp'},
+  {name:'Potato starch',amount:90,unit:'g'},
+  {name:'Egg white',amount:1,unit:'whole'},
+  {name:'Cooking oil spray',amount:1,unit:'to taste'},
+  {section:'TOPPING'},
+  {name:'Salt',amount:0.5,unit:'tsp'},
+  {name:'Chinese five spice powder',amount:0.5,unit:'tsp'},
+  {name:'Brown sugar',amount:0.5,unit:'tsp'},
+  {name:'White pepper',amount:0.5,unit:'tsp'},
+  {name:'Thai basil leaves',amount:20,unit:'g'},
+],
+steps:[
+  'Dice the chicken thighs into 2.5cm pieces.',
+  'In a bowl, mix the white pepper, five spice powder, minced garlic, minced ginger, Shaoxing wine, soy sauce and egg white to make the marinade.',
+  'Add the chicken to the marinade and set aside for 30 minutes, or overnight in the fridge.',
+  'Tip the potato starch onto a plate and fully coat the chicken pieces in the starch.',
+  'Coat the air fryer tray with spray oil, place the coated chicken in the tray and lightly spray with more oil.',
+  'Cook in the air fryer at 200 degrees C for 13-15 minutes, flipping halfway through, until crispy and golden brown.',
+  'Add the Thai basil on top of the chicken and air fry for a further 2-3 minutes.',
+  'Mix the salt, five spice powder, brown sugar and white pepper together and sprinkle over the cooked chicken to serve.',
+]},
+
 ];
 if (typeof module !== 'undefined') module.exports = { CATEGORIES, CUISINES, RECIPES };
