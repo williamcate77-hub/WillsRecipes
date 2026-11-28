@@ -3,7 +3,7 @@
 // from cache; the network is only touched to fill the cache. Bump VERSION on
 // every deploy that changes any precached file, so clients pick up the update.
 
-const VERSION = 'cww-v27';
+const VERSION = 'cww-v28';
 
 const PRECACHE = [
   '/',
